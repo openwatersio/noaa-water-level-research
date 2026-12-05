@@ -1,0 +1,131 @@
+{
+  "archive": {
+    "releaseId": 470612451,
+    "tag": "receipts-20261205T195113Z-2dc8808a52c24ad6a97828a2cb81607c"
+  },
+  "context": {
+    "batchId": "20261205T195113Z-2dc8808a52c24ad6a97828a2cb81607c",
+    "codeCommit": "bb84228cdf1685eacc37fea2d0a3bd231fa88fcd",
+    "createdAt": "2026-12-05T19:51:13.374282Z",
+    "event": "workflow_dispatch",
+    "origin": "github",
+    "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+    "runAttempt": "1",
+    "runId": "47561947514",
+    "scheduledAt": null,
+    "scheduling": {
+      "actionsCreatedAt": "2026-12-05T19:51:02Z",
+      "actionsStartedAt": "2026-12-05T19:51:02Z",
+      "admittedAt": "2026-12-05T19:51:14.025867Z",
+      "cronScheduledAt": "2026-12-05T19:50:57.000Z",
+      "dispatchId": "9e4791bb-e716-4f73-a53c-d4d9490be142",
+      "dispatchedAt": "2026-12-05T19:51:01.156Z",
+      "expectedCommit": "bb84228cdf1685eacc37fea2d0a3bd231fa88fcd",
+      "slot": "2026-12-05T19:50:00Z",
+      "source": "external-watchdog"
+    }
+  },
+  "exitCode": 0,
+  "finishedAt": "2026-12-05T19:52:10.381260Z",
+  "startedAt": "2026-12-05T19:51:14.055386Z",
+  "state": "complete",
+  "tick": {
+    "acquisitionGap": null,
+    "attemptId": "50b3b6b9f8aa4d6989d86b64ce17caf0",
+    "exitCode": 0,
+    "finishedAt": "2026-12-05T19:52:01.158274Z",
+    "forecastCycles": [
+      "2026-12-05T18:00:00Z",
+      "2026-12-05T12:00:00Z",
+      "2026-12-05T06:00:00Z"
+    ],
+    "forecastStore": "forecasts",
+    "forecasts": [
+      {
+        "contractReport": null,
+        "contractStatus": null,
+        "cycleAt": "2026-12-05T18:00:00Z",
+        "manifest": "forecasts/attempt-20261205-18-2da1a4efb12640efa1d4a6b84bab1101.json",
+        "products": {
+          "csv": {
+            "httpStatus": 404,
+            "state": "http_error"
+          },
+          "shef": {
+            "httpStatus": 404,
+            "state": "http_error"
+          }
+        },
+        "state": "expected_unpublished"
+      },
+      {
+        "contractReport": "forecasts/attempt-20261205-12-a957dd34311c4771a8ecf910cd11f292-contract.json",
+        "contractStatus": "disagreement",
+        "cycleAt": "2026-12-05T12:00:00Z",
+        "manifest": "forecasts/attempt-20261205-12-a957dd34311c4771a8ecf910cd11f292.json",
+        "products": {
+          "csv": {
+            "httpStatus": 200,
+            "state": "complete"
+          },
+          "shef": {
+            "httpStatus": 200,
+            "state": "complete"
+          }
+        },
+        "state": "complete"
+      },
+      {
+        "contractReport": "forecasts/attempt-20261205-06-af711887a60148d09fef53bc1a65ab9b-contract.json",
+        "contractStatus": "disagreement",
+        "cycleAt": "2026-12-05T06:00:00Z",
+        "manifest": "forecasts/attempt-20261205-06-af711887a60148d09fef53bc1a65ab9b.json",
+        "products": {
+          "csv": {
+            "httpStatus": 200,
+            "state": "complete"
+          },
+          "shef": {
+            "httpStatus": 200,
+            "state": "complete"
+          }
+        },
+        "state": "complete"
+      }
+    ],
+    "limits": {
+      "maxBytesPerProduct": 16777216,
+      "timeoutSeconds": 30
+    },
+    "manifest": "ticks/50b3b6b9f8aa4d6989d86b64ce17caf0.json",
+    "observationStore": "observations",
+    "observationWindow": {
+      "beginAt": "2026-11-30T19:48:00Z",
+      "endAt": "2026-12-05T19:48:00Z"
+    },
+    "observations": [
+      {
+        "error": null,
+        "manifest": "observations/attempt-50b3b6b9f8aa4d6989d86b64ce17caf0-9449880.json",
+        "state": "complete",
+        "station": "9449880"
+      },
+      {
+        "error": null,
+        "manifest": "observations/attempt-50b3b6b9f8aa4d6989d86b64ce17caf0-9444900.json",
+        "state": "complete",
+        "station": "9444900"
+      },
+      {
+        "error": null,
+        "manifest": "observations/attempt-50b3b6b9f8aa4d6989d86b64ce17caf0-9447130.json",
+        "state": "complete",
+        "station": "9447130"
+      }
+    ],
+    "schemaVersion": 1,
+    "startManifest": "ticks/50b3b6b9f8aa4d6989d86b64ce17caf0-start.json",
+    "startedAt": "2026-12-05T19:51:29.214599Z",
+    "state": "complete_with_unpublished"
+  }
+}
