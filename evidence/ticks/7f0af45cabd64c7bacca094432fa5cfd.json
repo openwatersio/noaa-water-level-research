@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "attemptId": "7f0af45cabd64c7bacca094432fa5cfd",
+  "startedAt": "2026-12-16T19:51:38.906554Z",
+  "startManifest": "ticks/7f0af45cabd64c7bacca094432fa5cfd-start.json",
+  "manifest": "ticks/7f0af45cabd64c7bacca094432fa5cfd.json",
+  "acquisitionGap": null,
+  "observationWindow": {
+    "beginAt": "2026-12-11T19:48:00Z",
+    "endAt": "2026-12-16T19:48:00Z"
+  },
+  "forecastCycles": [
+    "2026-12-16T18:00:00Z",
+    "2026-12-16T12:00:00Z",
+    "2026-12-16T06:00:00Z"
+  ],
+  "observationStore": "observations",
+  "forecastStore": "forecasts",
+  "limits": {
+    "maxBytesPerProduct": 16777216,
+    "timeoutSeconds": 30
+  },
+  "observations": [
+    {
+      "station": "9449880",
+      "manifest": "observations/attempt-7f0af45cabd64c7bacca094432fa5cfd-9449880.json",
+      "state": "complete",
+      "error": null
+    },
+    {
+      "station": "9444900",
+      "manifest": "observations/attempt-7f0af45cabd64c7bacca094432fa5cfd-9444900.json",
+      "state": "complete",
+      "error": null
+    },
+    {
+      "station": "9447130",
+      "manifest": "observations/attempt-7f0af45cabd64c7bacca094432fa5cfd-9447130.json",
+      "state": "complete",
+      "error": null
+    }
+  ],
+  "forecasts": [
+    {
+      "cycleAt": "2026-12-16T18:00:00Z",
+      "manifest": "forecasts/attempt-20261216-18-d75533dd38f9432abea850cdd26f0dd8.json",
+      "state": "expected_unpublished",
+      "products": {
+        "shef": {
+          "state": "http_error",
+          "httpStatus": 404
+        },
+        "csv": {
+          "state": "http_error",
+          "httpStatus": 404
+        }
+      },
+      "contractStatus": null,
+      "contractReport": null
+    },
+    {
+      "cycleAt": "2026-12-16T12:00:00Z",
+      "manifest": "forecasts/attempt-20261216-12-23f6a3c8c63340118c3199e610f9d239.json",
+      "state": "complete",
+      "products": {
+        "shef": {
+          "state": "complete",
+          "httpStatus": 200
+        },
+        "csv": {
+          "state": "complete",
+          "httpStatus": 200
+        }
+      },
+      "contractStatus": "disagreement",
+      "contractReport": "forecasts/attempt-20261216-12-23f6a3c8c63340118c3199e610f9d239-contract.json"
+    },
+    {
+      "cycleAt": "2026-12-16T06:00:00Z",
+      "manifest": "forecasts/attempt-20261216-06-81001959dc784cbca3e34a134cdad12d.json",
+      "state": "complete",
+      "products": {
+        "shef": {
+          "state": "complete",
+          "httpStatus": 200
+        },
+        "csv": {
+          "state": "complete",
+          "httpStatus": 200
+        }
+      },
+      "contractStatus": "disagreement",
+      "contractReport": "forecasts/attempt-20261216-06-81001959dc784cbca3e34a134cdad12d-contract.json"
+    }
+  ],
+  "state": "complete_with_unpublished",
+  "exitCode": 0,
+  "finishedAt": "2026-12-16T19:52:17.981191Z"
+}
