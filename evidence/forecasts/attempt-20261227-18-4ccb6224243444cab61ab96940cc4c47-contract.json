@@ -1,0 +1,204 @@
+{
+  "status": "consistent",
+  "manifest": "/home/runner/work/_temp/noaa/receipts/forecasts/attempt-20261227-18-4ccb6224243444cab61ab96940cc4c47.json",
+  "cycleAt": "2026-12-27T18:00:00Z",
+  "scope": "West: Friday Harbor, Port Townsend, Seattle; native export consistency only",
+  "scoringPermitted": false,
+  "adapterAccepted": false,
+  "receiptIsFirstPublication": false,
+  "atomicPublication": false,
+  "products": {
+    "shef": {
+      "state": "complete",
+      "status": 200,
+      "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/petss/prod/etss.20261227/etss.t18z.shef.tar.gz",
+      "returnedUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/petss/prod/etss.20261227/etss.t18z.shef.tar.gz",
+      "sha256": "3065b67017c5dc2d9255a9f865883b694375a4a593232e511e9949cb94ffdd21",
+      "requestStartedAt": "2026-12-28T01:51:58.110258Z",
+      "responseReceivedAt": "2026-12-28T01:51:58.212155Z",
+      "receivedAt": "2026-12-28T01:51:58.269786Z",
+      "finishedAt": "2026-12-28T01:51:58.269819Z",
+      "headers": {
+        "Server": "Apache",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' *;",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-cache, private, max-age=14400",
+        "Last-Modified": "Sun, 27 Dec 2026 22:49:13 GMT",
+        "Accept-Ranges": "bytes",
+        "Content-Length": "126516",
+        "Expires": "Mon, 28 Dec 2026 04:09:40 GMT",
+        "Content-Type": "application/x-gzip",
+        "Date": "Mon, 28 Dec 2026 01:51:58 GMT",
+        "Connection": "close",
+        "Akamai-Request-BC": "[a=23.39.237.173,b=2429110925,c=g,n=US_TX_IRVING,o=20940]",
+        "Akamai-GRN": "0.aded2717.1798422718.90c94a8d",
+        "Strict-Transport-Security": "max-age=31536000 ; preload"
+      },
+      "error": null
+    },
+    "csv": {
+      "state": "complete",
+      "status": 200,
+      "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/petss/prod/etss.20261227/etss.t18z.csv.tar.gz",
+      "returnedUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/petss/prod/etss.20261227/etss.t18z.csv.tar.gz",
+      "sha256": "2d8a186bae713b6b2c75381260a0caebb3005b3bdf277c09906e57086fa8385a",
+      "requestStartedAt": "2026-12-28T01:52:01.563423Z",
+      "responseReceivedAt": "2026-12-28T01:52:01.684328Z",
+      "receivedAt": "2026-12-28T01:52:01.856895Z",
+      "finishedAt": "2026-12-28T01:52:01.856934Z",
+      "headers": {
+        "Server": "Apache",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Security-Policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' *;",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-cache, private, max-age=14400",
+        "Accept-Ranges": "bytes",
+        "Expires": "Mon, 28 Dec 2026 02:52:00 GMT",
+        "Content-Type": "application/x-gzip",
+        "Last-Modified": "Sun, 27 Dec 2026 22:49:13 GMT",
+        "Content-Length": "9076080",
+        "Date": "Mon, 28 Dec 2026 01:52:01 GMT",
+        "Connection": "close",
+        "Akamai-Request-BC": "[a=23.39.237.173,b=2429123645,c=g,n=US_TX_IRVING,o=20940],[c=c,n=US_TX_DALLAS,o=20940]",
+        "Akamai-GRN": "0.aded2717.1798422721.90c97c3d",
+        "Strict-Transport-Security": "max-age=31536000 ; preload"
+      },
+      "error": null
+    }
+  },
+  "stations": {
+    "FRDW1": {
+      "stationId": "9449880",
+      "status": "consistent",
+      "flags": [],
+      "declaredStart": "2026-12-27T18:00:00Z",
+      "declaredEnd": "2027-01-01T00:00:00Z",
+      "bulletinCreatedAt": "2026-12-27T22:48:00Z",
+      "parameter": "HMIFV",
+      "datum": "MLLW",
+      "units": "feet",
+      "timeZone": "UTC",
+      "printedDecimals": 3,
+      "sameTime": {
+        "compared": 103,
+        "missing": 0,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.001",
+        "disagreements": []
+      },
+      "csv": {
+        "rows": 2221,
+        "missingRows": 0,
+        "start": "2026-12-22T18:00:00Z",
+        "end": "2027-01-01T00:00:00Z",
+        "observedSpanComplete": true,
+        "expectedStart": "2026-12-22T18:00:00Z",
+        "expectedEnd": "2027-01-01T00:00:00Z",
+        "declarationSource": "paired SHEF and observed October 2026 export contract"
+      },
+      "arithmetic": {
+        "formula": "TWL = TIDE + SURGE + BIAS",
+        "compared": 222,
+        "missingComponents": 1999,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.002",
+        "exceptions": []
+      }
+    },
+    "PTWW1": {
+      "stationId": "9444900",
+      "status": "consistent",
+      "flags": [],
+      "declaredStart": "2026-12-27T18:00:00Z",
+      "declaredEnd": "2027-01-01T00:00:00Z",
+      "bulletinCreatedAt": "2026-12-27T22:48:00Z",
+      "parameter": "HMIFV",
+      "datum": "MLLW",
+      "units": "feet",
+      "timeZone": "UTC",
+      "printedDecimals": 3,
+      "sameTime": {
+        "compared": 103,
+        "missing": 0,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.001",
+        "disagreements": []
+      },
+      "csv": {
+        "rows": 2221,
+        "missingRows": 0,
+        "start": "2026-12-22T18:00:00Z",
+        "end": "2027-01-01T00:00:00Z",
+        "observedSpanComplete": true,
+        "expectedStart": "2026-12-22T18:00:00Z",
+        "expectedEnd": "2027-01-01T00:00:00Z",
+        "declarationSource": "paired SHEF and observed October 2026 export contract"
+      },
+      "arithmetic": {
+        "formula": "TWL = TIDE + SURGE + BIAS",
+        "compared": 222,
+        "missingComponents": 1999,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.002",
+        "exceptions": []
+      }
+    },
+    "EBSW1": {
+      "stationId": "9447130",
+      "status": "consistent",
+      "flags": [],
+      "declaredStart": "2026-12-27T18:00:00Z",
+      "declaredEnd": "2027-01-01T00:00:00Z",
+      "bulletinCreatedAt": "2026-12-27T22:48:00Z",
+      "parameter": "HMIFV",
+      "datum": "MLLW",
+      "units": "feet",
+      "timeZone": "UTC",
+      "printedDecimals": 3,
+      "sameTime": {
+        "compared": 103,
+        "missing": 0,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.001",
+        "disagreements": []
+      },
+      "csv": {
+        "rows": 2221,
+        "missingRows": 0,
+        "start": "2026-12-22T18:00:00Z",
+        "end": "2027-01-01T00:00:00Z",
+        "observedSpanComplete": true,
+        "expectedStart": "2026-12-22T18:00:00Z",
+        "expectedEnd": "2027-01-01T00:00:00Z",
+        "declarationSource": "paired SHEF and observed October 2026 export contract"
+      },
+      "arithmetic": {
+        "formula": "TWL = TIDE + SURGE + BIAS",
+        "compared": 222,
+        "missingComponents": 1999,
+        "maxAbsFeet": "0.000",
+        "toleranceFeet": "0.002",
+        "exceptions": []
+      }
+    }
+  },
+  "declarations": {
+    "title": ":SHEF ENCODED 1 HOUR STORM SURGE + TIDE GUIDANCE",
+    "provider": ":PROVIDED BY DOC/NOAA/NWS/OSTI/MDL",
+    "datum": "MLLW",
+    "units": "feet",
+    "timeZone": "UTC",
+    "parameter": "HMIFV",
+    "cadence": "DIH01",
+    "excludedStations": {
+      "HRVC1": "HMIFX",
+      "RYAC1": "HMIFX"
+    },
+    "region": "west"
+  }
+}
